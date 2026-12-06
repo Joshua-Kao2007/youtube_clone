@@ -147,3 +147,7 @@ Remember to not do it during .forEach all statements.
 gh auth login
 gh auth status
 gh auth switch --user Joshua-Kao2007
+
+git config user.name
+git config user.email
+git log -1
