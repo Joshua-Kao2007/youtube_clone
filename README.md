@@ -143,3 +143,7 @@ Promise --> Promise for the outcome of an async await function. Can be Resolve o
 
 Dependent vs Independent Operations
 Remember to not do it during .forEach all statements. 
+
+gh auth login
+gh auth status
+gh auth switch --user Joshua-Kao2007
